@@ -1,0 +1,14 @@
+# compiled classes
+out/
+*.class
+
+# your real DB password
+db.properties
+
+# JDBC driver (download it yourself, see lib/README.txt)
+lib/*.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
