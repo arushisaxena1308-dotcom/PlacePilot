@@ -1,4 +1,4 @@
-# Placement Tracker
+# PlacePilot - Smart Campus Placement Management System
 
 A web application that helps a college training and placement cell track **students, companies, applications and interviews**, and generate placement reports.
 
@@ -27,7 +27,7 @@ Built with **Java (JDBC)**, **MySQL** and **HTML/CSS**. It uses only the JDK's b
 ## Project structure
 
 ```
-placement-tracker/
+PlacePilot/
 ├── database/
 │   ├── schema.sql          # creates the database and 5 tables
 │   └── sample_data.sql     # 12 students, 6 companies, 24 applications, 5 interviews
@@ -149,4 +149,4 @@ The admin account is created automatically the first time the app starts. To use
 
 ## Author
 
-Your Name, B.Tech (CSE/IT), 3rd Year
+Arushi Saxena, B.Tech (Computer Science and Engineering), 3rd Year
